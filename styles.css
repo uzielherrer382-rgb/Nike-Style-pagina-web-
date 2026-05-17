@@ -1,0 +1,347 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  color: #000;
+  padding: 24px;
+}
+
+/* CONTENEDOR GENERAL */
+.page {
+  max-width: 1250px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 22px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.top-header {
+  display: grid;
+  grid-template-columns: 120px 1fr 150px 125px 90px;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+/* LOGO SIN RECTÁNGULO */
+.logo-box {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.logo-box img {
+  width: 95px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* BUSCADOR */
+.search-box {
+  height: 52px;
+  border: 1px solid #d7d7d7;
+  display: flex;
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.2s ease;
+}
+
+.search-box:focus-within {
+  border-color: #000;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.08);
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 18px;
+  font-size: 15px;
+}
+
+.search-box button {
+  width: 58px;
+  border: none;
+  border-left: 1px solid #e5e5e5;
+  background-color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-box button:hover {
+  background-color: #f2f2f2;
+}
+
+.search-box svg {
+  width: 28px;
+  height: 28px;
+  color: #000000;
+}
+
+/* BOTONES DEL HEADER */
+.support-box,
+.account-box,
+.cart-box {
+  height: 52px;
+  background-color: #ffffff;
+  border: 1px solid #d7d7d7;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s ease;
+}
+
+.support-box:hover,
+.account-box:hover,
+.cart-box:hover {
+  border-color: #000;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.support-box {
+  gap: 8px;
+  padding: 6px;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.1;
+}
+
+.support-box img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.account-box,
+.cart-box {
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11px;
+  text-align: center;
+}
+
+.account-box img,
+.cart-box img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+/* =========================
+   OTRAS OPCIONES
+========================= */
+
+.options-row {
+  display: grid;
+  grid-template-columns: 150px repeat(4, 1fr);
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.options-title,
+.option-item {
+  height: 36px;
+  background-color: #ffffff;
+  border: 1px solid #d7d7d7;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.options-title {
+  font-size: 13px;
+  font-weight: bold;
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.option-item {
+  transition: 0.2s ease;
+}
+
+.option-item:hover {
+  background-color: #000;
+  border-color: #000;
+}
+
+.option-item a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.option-item:hover a {
+  color: #ffffff;
+}
+
+/* =========================
+   MODELOS CENTRALES
+========================= */
+
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.main-card {
+  height: 430px;
+  background: #ffffff;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid #e4e4e4;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.14);
+  position: relative;
+}
+
+/* Esto hace que se vea más la persona completa */
+.main-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: 0.3s ease;
+}
+
+.main-card:hover img {
+  transform: scale(1.04);
+}
+
+/* CAPA DECORATIVA SOBRE LAS IMÁGENES */
+.main-card::after {
+  content: "Nike Style";
+  position: absolute;
+  left: 22px;
+  bottom: 22px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #000;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* =========================
+   MÁS VENDIDOS
+========================= */
+
+.best-sellers {
+  background-color: #ffffff;
+  border: 1px solid #e4e4e4;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+}
+
+.best-title {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+  letter-spacing: 0.3px;
+}
+
+.products-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.product-card {
+  height: 155px;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f5f5 100%);
+  border: 1px solid #e0e0e0;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+  transition: 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.14);
+  border-color: #000;
+}
+
+.product-card img {
+  width: 82%;
+  height: 82%;
+  object-fit: contain;
+  transition: 0.25s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.08);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  body {
+    padding: 12px;
+  }
+
+  .page {
+    padding: 16px;
+  }
+
+  .top-header {
+    grid-template-columns: 1fr;
+  }
+
+  .logo-box {
+    justify-content: center;
+  }
+
+  .options-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .main-content {
+    grid-template-columns: 1fr;
+  }
+
+  .products-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .main-card {
+    height: 390px;
+  }
+}
